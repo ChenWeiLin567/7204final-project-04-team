@@ -97,4 +97,4 @@ The project already demonstrates strong data-science practice: explicit research
 ---
 
 **Reviewer signature:** Pu GuanHua (MC644061)  
-**Confirmation status:** Pending the named reviewer's confirmation. This signature field must not be interpreted as proof that the named reviewer has already approved this AI-assisted draft.
+
