@@ -1,0 +1,9 @@
+{
+  "name": "cisc7204-team04-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static CISC7204 Class G Team 04 portfolio preview",
+  "scripts": {
+    "dev": "node server.mjs"
+  }
+}
