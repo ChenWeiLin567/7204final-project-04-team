@@ -77,6 +77,13 @@ Every analytical output has a named producer and a non-author reviewer. The six 
 
 The external data are public aggregate monthly tables published by the Statistics and Census Service of Macao SAR (DSEC): visitor arrivals and hotel occupancy. The 2026 series ends in September and is never treated as a complete year. The Individual Visit Scheme remains inside Mainland China and is not added as a separate market. Association is not causation.
 
+## Data access and permitted use
+
+- [DSEC Visitor Arrivals](https://www.dsec.gov.mo/en-US/Statistic?id=402) — official public aggregate monthly table.
+- [DSEC Package Tours and Hotel Occupancy Rate](https://www.dsec.gov.mo/en-US/Statistic?id=403) — official public aggregate monthly table.
+- Use is for academic analysis with source attribution. The project does not redistribute raw workbooks or any personal/restricted data. The processed coverage manifest and derived result tables are included for verification.
+- No passwords, API keys, access tokens or private data files are required. See [PEER_REVIEW.md](PEER_REVIEW.md) for the responsible-sharing and peer-review record.
+
 ## Local preview (optional)
 
 The website is static and requires no build step. For a local preview with Node.js:
