@@ -2,7 +2,7 @@
 
 - Repository: https://github.com/ChenWeiLin567/7204final-project-04-team
 - Portfolio: https://chenweilin567.github.io/7204final-project-04-team/
-- Files covered by this manifest: 58
+- Files covered by this manifest: 59
 - Scope: analysis notebook, processed data, result tables, six high-resolution figures, interactive HTML, optimized PDF/DOCX, planning documents, presentations, exact speaker notes, team records, and source archives.
 
 | File | Bytes | SHA-256 |
@@ -13,6 +13,7 @@
 | `data/data_dictionary.csv` | 1,432 | `0d5973a1a20563b7b1acdf285b3a6d75f327352b5b513279fbe0e9ca25260c08` |
 | `data/DATASET.md` | 10,412 | `772b11d6073f82f5098d6ede55f386264e3b99e4b19a5d46a60959869a004b14` |
 | `data/processed/panel_months.csv` | 844 | `0744fe5fa03c496d310f5e19819d9dbd8c4e6e37dfa01edad0c9f99c861b1c01` |
+| `FEEDBACK_PuGuanHua_MC644061.md` | 9,544 | `a7fadab912fcd9c4bd0fc39c0e7dcf789a46db0556798759905b4faad332f6ec` |
 | `figures/F1.png` | 560,164 | `7b2edd18cf02ed2e4cf777fbe564b3e05d8e8d8b861df3f8b634f230a1e46bd6` |
 | `figures/F2.png` | 113,032 | `56fa92cd580fa2d8b18a4e860c94a0a174b8659b3b9eefb5b623957d07069f2d` |
 | `figures/F3.png` | 289,505 | `23cd6bf226490f21cc9f6f9ad6927e1ef6739c5d89e93e913e09a7f7875a9e50` |
