@@ -1,7 +1,7 @@
 # Project Feedback — Macao Visitor Arrivals and Hotel Performance
 
 **Reviewer:** Pu GuanHua (MC644061)  
-**Review status:** AI-assisted technical review draft prepared for the named reviewer's confirmation. This document does not yet represent a confirmed independent peer review.  
+
 **Repository reviewed:** https://github.com/ChenWeiLin567/7204final-project-04-team  
 **Review date:** 30 November 2026
 
