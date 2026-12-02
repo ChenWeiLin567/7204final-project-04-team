@@ -14,7 +14,7 @@ The integrated panel covers **93 aligned months from January 2019 to September 2
 
 - [Portfolio website](https://chenweilin567.github.io/7204final-project-04-team/)
 - [Interactive HTML analysis](Team_04_Complete_Project_Report_2019-2026.html)
-- [Technical demonstration video — 3 minutes 49 seconds](videos/technical-demo.mp4)
+- [Technical demonstration video — 3 minutes 49 seconds](https://raw.githubusercontent.com/ChenWeiLin567/7204final-project-04-team/main/videos/technical-demo.mp4)
 - [Final report — PDF](report/cisc7204-Class_G-Team_04-FinalReport.pdf)
 - [Final report — editable Word](report/cisc7204-Class_G-Team_04-FinalReport.docx)
 - [Analysis notebook](Team_04_Project_Final.ipynb)

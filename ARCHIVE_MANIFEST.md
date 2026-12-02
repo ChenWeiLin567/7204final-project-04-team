@@ -2,7 +2,7 @@
 
 - Repository: https://github.com/ChenWeiLin567/7204final-project-04-team
 - Portfolio: https://chenweilin567.github.io/7204final-project-04-team/
-- Files covered by this manifest: 60
+- Files covered by this manifest: 61
 - Scope: analysis notebook, processed data, result tables, six high-resolution figures, interactive HTML, optimized PDF/DOCX, planning documents, presentations, exact speaker notes, team records, and source archives.
 
 | File | Bytes | SHA-256 |
@@ -13,7 +13,7 @@
 | `data/data_dictionary.csv` | 1,432 | `0d5973a1a20563b7b1acdf285b3a6d75f327352b5b513279fbe0e9ca25260c08` |
 | `data/DATASET.md` | 10,412 | `772b11d6073f82f5098d6ede55f386264e3b99e4b19a5d46a60959869a004b14` |
 | `data/processed/panel_months.csv` | 844 | `0744fe5fa03c496d310f5e19819d9dbd8c4e6e37dfa01edad0c9f99c861b1c01` |
-| `FEEDBACK_PuGuanHua_MC644061.md` | 9,544 | `a7fadab912fcd9c4bd0fc39c0e7dcf789a46db0556798759905b4faad332f6ec` |
+| `FEEDBACK_PuGuanHua_MC644061.md` | 9,277 | `c00daeb2bb130a9463a13ff6d5fdb304dcf269baa05c531399ae4527a4989870` |
 | `figures/F1.png` | 560,164 | `7b2edd18cf02ed2e4cf777fbe564b3e05d8e8d8b861df3f8b634f230a1e46bd6` |
 | `figures/F2.png` | 113,032 | `56fa92cd580fa2d8b18a4e860c94a0a174b8659b3b9eefb5b623957d07069f2d` |
 | `figures/F3.png` | 289,505 | `23cd6bf226490f21cc9f6f9ad6927e1ef6739c5d89e93e913e09a7f7875a9e50` |
@@ -21,7 +21,7 @@
 | `figures/F5.png` | 410,933 | `cb7ad4f1512412ae22aa90267434bb994b5ba934f9d6119b99da7590eaeedfe6` |
 | `figures/F6.png` | 445,087 | `fc03da1f0c73d692336d4a51cbfe652ba44731644a40b8f2106f33b8e1974341` |
 | `figures/FIGURES.md` | 2,306 | `02bb09bf106ab859e6d3015110763cb4d7d1b06225b7738add145d2302441b19` |
-| `index.html` | 18,166 | `1c52d866258be2dce8a5a8ca82ad0afed2cb3d8e54756ae24a004fbe368d6294` |
+| `index.html` | 18,245 | `74ece0331e50b41538d795c043eb492b876599fbd793043d91e2a8739ddc1522` |
 | `outputs/tables/T1_period_summary.csv` | 247 | `6e89cf27a238683d802bc50e69500d8e5eb82d82526c9be004b4ea97e027c5db` |
 | `outputs/tables/T2_source_market_shares.csv` | 454 | `b038c9d1e178869764859a8d0b192cfd57ed194d9294b44ed4e7726793aeaa9f` |
 | `outputs/tables/T3_correlations.csv` | 154 | `a71213be98dba0c5cdef39f1a02743998bde4597025ea1cd040a2d05a9baa95f` |
@@ -36,11 +36,12 @@
 | `planning/CISC7204_ClassG_Team04_Work_Plan_I.pdf` | 12,912 | `ad37a84fd1548276da0f84afc2d192c02153346708cddb93fdf39d451490ddf4` |
 | `planning/review-drafts/CISC7204_Team04_团队工作计划I_核对稿.pdf` | 128,433 | `16e082244e6a16a3f559004c404381dffa39838a9f9b61b3a1de2446424a72cd` |
 | `planning/review-drafts/CISC7204_Team04_首次会议记录_核对稿.pdf` | 104,826 | `d130d3aacf9700984de5a13b89d45e097894d0c8cde16d69e565c03153c86308` |
-| `presentations/CISC7204_ClassG_Team04_Chen_FinalStory.pptx` | 2,517,653 | `9013106859b316a8883910322a193f6b432e23cfdc0e17eef75b309906902f54` |
-| `presentations/CISC7204_ClassG_Team04_Chen_FinalStory_Speaker_Notes.docx` | 42,801 | `1154797a67e582003c894c72c15d0269eb7c9e0735a1852203c97af3fd3fdd7a` |
+| `presentations/CISC7204_ClassG_Team04_Chen_FinalStory.pptx` | 2,503,934 | `bba16ab5cae45e5e35be2ca900a5bd8f8bb2861747f068cf14a32bf88ec8e087` |
+| `presentations/CISC7204_ClassG_Team04_Chen_FinalStory_Speaker_Notes.docx` | 42,715 | `c9b4b7eee2d4b298dcbb81213b2d853ee3fab923880f41a573b4a17894fca8b6` |
+| `presentations/CISC7204_ClassG_Team04_Chen_Technical_Demo_3min_Recording_Guide.docx` | 43,437 | `fe4742fa0b700407ea8aad97c3f92a49cd62092962cf1505fbd81253a16efb19` |
 | `presentations/CISC7204_ClassG_Team04_Ongoing_Work.pptx` | 801,114 | `c6826f1e69e023445e11f600efa76d04f47e8d625f01276c3c3ea0f371648985` |
 | `PROJECT_README.md` | 13,897 | `936427db4cd25e630799f9ada036bb3f2d62fe6e0cd2a9d0a8a1bdb3ef8d7bc4` |
-| `README.md` | 6,006 | `dc12c0ff0bed731e4324172cbda0f49a25f827171efdfd5fcf7aa35026c8d82f` |
+| `README.md` | 6,085 | `e1185f4a12f9dd2ac491c2f60b9b8c488ae8189288d0b2d4e4c3b11c631a72fc` |
 | `report/cisc7204-Class_G-Team_04-FinalReport.docx` | 823,487 | `c565902a13b4e8fed2919952fab316aa69bf2ac58675efb18ee85ab7550dacdf` |
 | `report/cisc7204-Class_G-Team_04-FinalReport.pdf` | 1,365,941 | `666ca5d12fa2c9c54f8709c977d9f3c654cacbd00b5c221220d41076cea1f86f` |
 | `requirements.txt` | 388 | `8fbb2a03954ef9c7a8999ba14feb8b2babdaa2ed38fdd4fd923e541374261027` |
