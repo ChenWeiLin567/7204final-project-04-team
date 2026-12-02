@@ -2,7 +2,7 @@
 
 - Repository: https://github.com/ChenWeiLin567/7204final-project-04-team
 - Portfolio: https://chenweilin567.github.io/7204final-project-04-team/
-- Files covered by this manifest: 59
+- Files covered by this manifest: 60
 - Scope: analysis notebook, processed data, result tables, six high-resolution figures, interactive HTML, optimized PDF/DOCX, planning documents, presentations, exact speaker notes, team records, and source archives.
 
 | File | Bytes | SHA-256 |
@@ -21,7 +21,7 @@
 | `figures/F5.png` | 410,933 | `cb7ad4f1512412ae22aa90267434bb994b5ba934f9d6119b99da7590eaeedfe6` |
 | `figures/F6.png` | 445,087 | `fc03da1f0c73d692336d4a51cbfe652ba44731644a40b8f2106f33b8e1974341` |
 | `figures/FIGURES.md` | 2,306 | `02bb09bf106ab859e6d3015110763cb4d7d1b06225b7738add145d2302441b19` |
-| `index.html` | 17,893 | `7df6b786ab9dc46f769e59fac01e7ec6dd680ffa9aad1d6e553f9c75e0895d23` |
+| `index.html` | 18,166 | `1c52d866258be2dce8a5a8ca82ad0afed2cb3d8e54756ae24a004fbe368d6294` |
 | `outputs/tables/T1_period_summary.csv` | 247 | `6e89cf27a238683d802bc50e69500d8e5eb82d82526c9be004b4ea97e027c5db` |
 | `outputs/tables/T2_source_market_shares.csv` | 454 | `b038c9d1e178869764859a8d0b192cfd57ed194d9294b44ed4e7726793aeaa9f` |
 | `outputs/tables/T3_correlations.csv` | 154 | `a71213be98dba0c5cdef39f1a02743998bde4597025ea1cd040a2d05a9baa95f` |
@@ -40,7 +40,7 @@
 | `presentations/CISC7204_ClassG_Team04_Chen_FinalStory_Speaker_Notes.docx` | 42,801 | `1154797a67e582003c894c72c15d0269eb7c9e0735a1852203c97af3fd3fdd7a` |
 | `presentations/CISC7204_ClassG_Team04_Ongoing_Work.pptx` | 801,114 | `c6826f1e69e023445e11f600efa76d04f47e8d625f01276c3c3ea0f371648985` |
 | `PROJECT_README.md` | 13,897 | `936427db4cd25e630799f9ada036bb3f2d62fe6e0cd2a9d0a8a1bdb3ef8d7bc4` |
-| `README.md` | 5,920 | `9ab105dfb5e2f0fcaf6c8c6213d81fa56b8b51e45d06642098346a46d6295b48` |
+| `README.md` | 6,006 | `dc12c0ff0bed731e4324172cbda0f49a25f827171efdfd5fcf7aa35026c8d82f` |
 | `report/cisc7204-Class_G-Team_04-FinalReport.docx` | 823,487 | `c565902a13b4e8fed2919952fab316aa69bf2ac58675efb18ee85ab7550dacdf` |
 | `report/cisc7204-Class_G-Team_04-FinalReport.pdf` | 1,365,941 | `666ca5d12fa2c9c54f8709c977d9f3c654cacbd00b5c221220d41076cea1f86f` |
 | `requirements.txt` | 388 | `8fbb2a03954ef9c7a8999ba14feb8b2babdaa2ed38fdd4fd923e541374261027` |
@@ -66,3 +66,4 @@
 | `Team_04_Project_Final.ipynb` | 2,832,155 | `415247e400d4c9de2e5934b99efe637e4c32444f4e43f1a4635a83d0ec32834a` |
 | `verification/key_results.csv` | 633 | `44224250e69787ce0ebbd520648e33577ceac54eabdd5b90670d4fe2f4cdee39` |
 | `verification/verify_outputs.py` | 4,962 | `bcf600681ae6db5608aa75c76d4dc483f2dacb0f8bd1dc71f2a45db13b1badbf` |
+| `videos/technical-demo.mp4` | 9,012,904 | `c49929b5a3beb548804e69005d2e9032e8a71ecf18e8a5f74b1a34af198c8302` |
